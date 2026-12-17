@@ -1,0 +1,353 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Elite Downloader - The Best Video Downloader for YouTube</title>
+        <meta name="description" content="EliteDownloader - The Best Video Downloader for YouTube. Download your favorite videos easily with elitedownloader.">
+        <meta name="keywords" content="elitedownloader, elite download, elite video download, YouTube video downloader, video download, download videos">
+
+
+        <meta name="author" content="Bharathi M">
+        <meta name="robots" content="index, follow">
+    
+        <!-- Canonical Link -->
+        <link rel="canonical" href="https://elitedownloader.in/">
+    
+        <!-- Open Graph / General -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://elitedownloader.in/">
+        <meta property="og:title" content="Elite Downloader - The Best Elite Download Tool for Videos">
+        <meta property="og:description" content="Get the best elite download experience with our video downloader for YouTube and Instagram. Download videos in high quality up to 8K.">        
+        <meta property="og:image" content="https://elitedownloader.in/Elite-og.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Elite Downloader logo - Download videos from YouTube">
+        <meta property="og:site_name" content="Elite Downloader">
+    
+        <!-- Favicon and Icons -->
+        <link rel="shortcut icon" href="https://elitedownloader.in/favicons/favicon.ico" type="image/x-icon">
+        <link rel="apple-touch-icon" sizes="180x180" href="https://elitedownloader.in/favicons/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="https://elitedownloader.in/favicons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="https://elitedownloader.in/favicons/favicon-16x16.png">
+        <link rel="manifest" href="https://elitedownloader.in/favicons/site.webmanifest">
+        <link rel="mask-icon" href="https://elitedownloader.in/favicons/safari-pinned-tab.svg" color="#5bbad5">
+        <meta name="theme-color" content="#ffffff">
+    
+        <!-- External Libraries -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css">
+        <link href="main.css" rel="stylesheet" />
+    
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "EliteDownloader",
+                "url": "https://elitedownloader.in",
+                "description": "Download videos from YouTube in high quality using elitedownloader. The best site for elite download.",
+                "keywords": "elitedownloader, elite download, video download, YouTube downloader",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://elitedownloader.in/?q={search_term_string}",
+                  "query-input": "required name=search_term_string"
+                }
+              }              
+        </script>
+    
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-HK51LFQ6EW"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());           
+          gtag('config', 'G-HK51LFQ6EW');
+        </script>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2578841401294455"
+     crossorigin="anonymous"></script>
+    </head>
+    
+    
+    
+    
+<body>
+
+    <nav class="navbar navbar-expand sticky-top">
+        <h1 class="navbar-brand ms-5 mt-2" style="color: white;">
+            <a href="https://elitedownloader.in" style="color: inherit; text-decoration: none;">Elite Downloader</a>
+        </h1>
+        <div class="navbar-nav ms-auto me-3">
+            <a id="contact-link" class="nav-item nav-link" href="#Contact">
+                <img id="contact-icon" src="contact-outline.webp" width="30" height="30" class="d-inline-block align-top"
+                    alt="Contact Elite Downloade">
+            </a>
+            <a id="guide-link" class="nav-item nav-link" href="#guid">
+                <img id="guide-icon" src="guide-outline.webp" width="30" height="30" class="d-inline-block align-top"
+                    alt="Guide for using Elite Downloade">
+            </a>
+        </div>
+    </nav>
+
+    <div class="container first-container">
+        <div class="location-container dark">
+            <div class="container--header">
+                <div class="form-floating">
+                    <input type="text" id="videoUrl" name="song" class="form-control-lg" placeholder=""
+                        autocomplete="off">
+                    <label class="form-label" for="text">Enter a URL</label>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn" id="fetchbtn"> <img src="search.gif" alt="Fetch resolutions for Elite Downloader" width="25px" height="25px">Show
+            Resolutions</button>
+
+        <div class="avatar" id="thumbnail">
+        </div>
+
+        <div class="options">
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="240p" data-value="240">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected resolution">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Resolution not available">
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="360p" data-value="360">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="480p" data-value="480">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="720p" data-value="720">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="1080p" data-value="1080">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="2k" data-value="1440">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="4k" data-value="2160">
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" src="check.webp" alt="Selected Resolution">
+
+
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option resolution" value="8k" data-value="4320">
+
+                <img class="cross-icon" hidden width="52px" height="52px" src="cross.webp" alt="Not Available">
+                <img class="ok-icon" hidden width="28px" height="28px" style="right: 2px;" src="check.webp"
+                    alt="Selected Resolution">
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option audio-only " value="Download Audio" data-value="only-audio">
+                <img class="ok-icon" hidden width="20px" height="20px" src="check.webp" style="right: 2px;"
+                    alt="Selected Resolution">
+            </div>
+            <div class="option-wrapper">
+                <input type="button" class="btn option video-only" value="Download Video" data-value="only-video">
+                <img class="ok-icon" hidden width="20px" height="20px" style="right: 4px;" src="check.webp"
+                    alt="Selected Resolution">
+            </div>
+            <div class="option-wrapper av-wrapper">
+                <img class="ok-icon check" style="right: 50px;" hidden width="28px" height="28px" src="check.webp"
+                    alt="Selected Resolution">
+                <img class="ok-icon video" style="right: 50px;" width="28px" height="28px" src="video.gif"
+                    alt="Full Video">
+                <input type="button" class="btn option audiovideo " value="Download Full Video" data-value="audiovideo">
+            </div>
+
+        </div>
+
+        <button class="btn" id="download" style="display: none;">
+            <img class="ok-icon" style='right: 83px;' width="28px" height="28px" src="download.webp" alt="Download video with Elite Downloade">
+            download
+        </button>
+
+        <div class="loader-container">
+            <div class="spinner"></div>
+        </div>
+    </div>
+    <div class="container second-container scroll" >
+        <div class="row mt-3">
+            <div class="col-12  text-center h3  how-to-download-1 scroll" ><h2>--- How to Download ---</h2></div>
+            <div class="col-sm-6 col-md-6 col-lg-6 mb-4" id="guid">
+                <div  class="card scroll  h-100 ">
+                    <div class="card-body w-100">
+                        <div class="row g-0">
+                            <div class="col-lg-4">
+                                <div class="elite-card"></div>
+                            </div>
+                            <div class="col d-flex justify-content-center flex-column">
+
+                                <h2 class="card-title">Elite Downloader</h2>
+                                <p class="card-text">You can download  YouTube videos using Elite Downloader. We provide the
+                                    original
+                                    resolution as uploaded by the creator, so you might not be able to download all
+                                    resolutions.
+                                    What you download is exactly what was uploaded</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 text-center h3 how-to-download-2 scroll" ><h2>--- How to Download ---</h2></div>
+            <div class=" col-sm-6 col-md-6 col-lg-6 mb-4">
+                <div class="card scroll  h-100 ">
+                    <div class="card-body">
+                        <div class="copy-card"></div>
+                        <h3 class="card-title mt-lg-3"><i class="fa-regular fa-copy fa-bounce me-2"></i>Copy the Link</h3>
+                        <p class="card-text">Open the YouTube app/website, and copy the URL of the video
+                            you
+                            want to download
+                    </div>
+                </div>
+            </div>
+            <div class=" col-sm-6 col-md-6 col-lg-6 mb-4">
+                <div class="card scroll  h-100 ">
+                    <div class="card-body">
+                        <div class="paste-card "></div>
+                        <h3 class="card-title  mt-lg-3"><i class="fa-regular fa-paste fa-shake  me-2"></i>Paste the Link
+                        </h3>
+                        <p class="card-text">Return to the Elite Downloader website, paste the copied URL into the input
+                            field.
+                            <a href="youtube-blog.html" class="text-muted small" style="font-size: 0.8rem;">Learn more about YouTube downloads</a></p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+          
+            <div class=" col-sm-6 col-md-6 col-lg-6 mb-4">
+                <div class="card scroll  h-100 ">
+                    <div class="card-body">
+                        <div class="show-resolution-card"></div>
+                        <h3 class="card-title mt-lg-4"><i class="fa-solid fa-dna fa-spin me-2"></i>Show Resolutions</h3>
+                        <p class="card-text">Click the "Show Resolution" button to retrieve available download options
+                            based on the platform.
+                            <a href="youtube.html" class="text-muted small" style="font-size: 0.8rem;">🔗 YouTube Landing</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class=" col-sm-12 col-md-12 col-lg-12 mb-4">
+                <div class="card scroll  h-100 ">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+
+                                <div class="option-card"></div>
+                            </div>
+                            <div class="col d-flex flex-column justify-content-center align-items-center">
+
+                                <h3 class="card-title ms-2 mt-4"><i class="fa-solid fa-film fa-beat me-2"></i>Choose
+                                    Format</h3>
+                                <p class="card-text ">
+                                <ul>
+                                    <li>Audio Only</li>
+                                    <li>Video Only (with selected resolution)</li>
+                                    <li>Audio and Video (with selected resolution)</li>
+                                </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" col-sm-12 col-md-12 col-lg-12 mb-4">
+                <div class="card scroll  h-100">
+                    <div class="card-body">
+                        <div class="download-card"></div>
+                        <h3 class="card-title mt-lg-3"><i class="fa-solid fa-download me-2"></i>Download</h3>
+                        <p class="card-text">After selecting your format, click the "Download" button to start your
+                            download.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="text-center text-lg-start text-white mb-3 scroll">
+        <section id="Contact" class="text-center contact-section ">
+            <h5 class="pt-3">CONTACT </h5>
+            <div class="row justify-content-center">
+                <a href="mailto:bharathibharathi5323@gmail.com"
+                    class="contact-link col-6 col-lg-3 d-flex align-items-center justify-content-center mb-2">
+                    <i class="fa-solid fa-lg fa-envelope me-2"></i>
+                    Email
+                </a>
+                <a href="https://github.com/bharathi-dotnet"
+                    class="contact-link col-6 col-lg-3 d-flex align-items-center justify-content-center mb-2">
+                    <i class="fa-brands fa-lg fa-github me-2"></i>
+                    GitHub
+                </a>
+                <a href="https://profile.indeed.com/?hl=en_IN&co=IN&from=gnav-jobseeker-profile--profile-one-frontend"
+                    class="contact-link col-6 col-lg-3 d-flex align-items-center justify-content-center mb-2">
+                    <i class="fa-brands fa-lg fa-linkedin-in me-2"></i>
+                    Indeed
+                </a>
+                <a href="https://www.instagram.com/bharathi__tech"
+                    class="contact-link col-6 col-lg-3 d-flex align-items-center justify-content-center mb-2">
+                    <i class="fa-brands fa-lg fa-instagram me-2"></i>
+                    Instagram
+                </a>
+            </div>
+        </section>
+        <div class="footer-container p-3 text-center text-lg-start d-flex flex-column flex-lg-row justify-content-lg-around align-items-center scroll">
+            <div class="footer-links mb-2 mb-lg-0">
+                <a href="privacy-policy.html" class="text-white ms-2">Privacy Policy</a> |
+                <a href="disclaimer.html" class="text-white ms-lg-2 me-2">Disclaimer</a>  <span class="vertical-bar"> | </span>
+                <br>
+                <a href="terms-and-conditions.html" class="text-white me-2">Terms and Conditions</a>
+            </div>
+            <div class="footer-copyright">
+                © 2024 <a class="text-white" href="https://elitedownloader.in" target="_blank" rel="noopener noreferrer">elitdownloader.in</a> All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <!-- Popup for Disclaimer -->
+<div class="popup" id="disclaimer-popup">
+    <div class="popup-content">
+        <h3>Disclaimer and Terms of Service</h3>
+        <p>By using this service, you agree to comply with our <a href="terms-and-conditions.html">Terms and Conditions</a> and acknowledge that our website functions as a tool to provide links to publicly available video files on the internet. Users are responsible for complying with copyright laws and the terms of service of the platforms they access.</p>
+        
+        <label>
+            <input type="checkbox" id="agree-checkbox">
+            I Agree to the Terms and Conditions and Disclaimer
+        </label>
+        <br><br>
+        <button id="agree-button" disabled>Continue</button>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous" defer></script>
+    <script async src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="https://kit.fontawesome.com/0577533679.js" crossorigin="anonymous"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js" defer></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
+
+
+
+
